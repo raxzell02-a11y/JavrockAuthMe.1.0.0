@@ -1,0 +1,14 @@
+name: JavaCrackAuth
+version: 4.0.0
+main: id.server.auth.JavaCrackAuth
+api-version: '1.21'
+description: All-in-one Auth untuk Paper 1.21.x: FastLogin-style Mojang check (tanpa plugin tambahan), Auto-login Premium & Bedrock (Floodgate), blokir awalan titik untuk Java, login chat tanpa /login, dan Anti-Bot.
+softdepend: [Floodgate]
+commands:
+  jcauth:
+    description: Command admin untuk mengelola password dan status akun.
+    permission: jcauth.admin
+    usage: /jcauth <reset|setpass|unregister|setpremium|delpremium|reload> <player> [password]
+  gantipass:
+    description: Ganti password untuk pemain Java Crack.
+    usage: /gantipass <password_lama> <password_baru>
